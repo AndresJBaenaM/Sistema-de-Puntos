@@ -1,0 +1,6 @@
+@Sistema_de_Puntos_HostAddress = http://localhost:5161
+
+GET {{Sistema_de_Puntos_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
